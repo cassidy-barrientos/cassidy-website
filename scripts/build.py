@@ -1,6 +1,7 @@
 """Render the editable website wording. Uses Python's standard library only."""
 from pathlib import Path
 import html
+import hashlib
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +31,8 @@ def build():
                 raise ValueError(f'Missing copy label: {key}')
             return render_text(values[key])
         output = re.sub(r'\{\{([^{}]+)\}\}', substitute, template.read_text())
+        css_version = hashlib.sha256((ROOT / 'styles.css').read_bytes()).hexdigest()[:12]
+        output = output.replace('href="styles.css"', f'href="styles.css?v={css_version}"')
         (ROOT / template.name).write_text(output)
     print('Website built from website-copy.md.')
 
