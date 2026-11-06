@@ -14,43 +14,40 @@ Barrientos
 ## Website / Top / Text 01
 
 PhD Graduate Student Researcher
-Environmental Engineering · UC Berkeley
+Environmental Engineering · University of California, Berkeley
 
 ## Website / Introduction / Text 01
 
-Investigating how energy choices shape the air we breathe.
+Investigating how power structures shape environmental decisions and their consequences.
 
 ## Website / About / Heading 01
 
-Better tools.
-More informed choices.
-*Cleaner air.*
+“Policy-thinking is and must be causality-thinking.”
+— Robert A. Dahl, *“Cause and Effect in the Study of Politics”*
 
 ## Website / About / Text 01
 
-I develop air quality modeling tools to investigate how energy and transportation choices shape the air we breathe.
+I develop modeling tools to investigate how decisions around energy, resource management, and environmental policy affect communities and neighborhoods. I design these tools to help evaluate policy options and understand who benefits—and who bears the costs.
 
 ## Website / Introduction / Text 02
 
-I’m a PhD researcher in Environmental Engineering at the University of California, Berkeley. My current work focuses on reduced-complexity air quality models: tools that make it possible to evaluate emissions scenarios quickly and bring air pollution evidence into policy decisions.
+I’m a PhD researcher in Environmental Engineering at the University of California, Berkeley. My current work focuses on building, validating, and applying reduced-complexity models (RCMs) for evaluating regional air quality. 
 
 ## Website / Introduction / Text 03
 
-My path to this work spans atmospheric science, renewable energy systems, biomass supply chains, and carbon crediting. Across these fields, I’m drawn to questions that benefit from bringing different disciplines—and different ways of knowing—into conversation.
+My "character arc" as a researcher has spanned a number of disciplines, including atmospheric science, renewable energy systems, biomass supply chains, and carbon crediting. I am most interested in  questions that are *intersectional in nature*, and that are best explored using interdisciplinary approaches.  
 
 ## Website / Introduction / Heading 01
 
-Research begins
-with the questions
-*we choose to ask.*
+How I approach research
 
 ## Website / Approach / Text 01
 
-I’m interested in research that can inform policy, engage multiple ways of knowing, and critically examine whose experiences are represented.
+I pursue research that can inform policy while recognizing science as one of several ways of understanding the world. I value bringing scientific analysis into conversation with lived experience and community expertise, with attention to whose knowledge informs decisions, whose experiences are represented, and what our methods may leave out.
 
 ## Website / Introduction / Text 04
 
-Community-embedded research is especially meaningful to me: work in which questions and experiments are shaped alongside community members. I value scientific inquiry that brings technical analysis into conversation with lived experience and Traditional Ecological Knowledge.
+Community-embedded research is especially meaningful to me. I value working alongside community members to shape research questions, design studies, and interpret findings, adapting the methods to the priorities and circumstances of each project.
 
 ## Website / Research / Heading 01
 
@@ -63,8 +60,8 @@ From the roadway to the forest, I study the connections between emissions, energ
 
 ## Website / Introduction / Heading 02
 
-Resolving air pollution
-near the road.
+Resolving sharp air pollution
+gradients near the roadways.
 
 ## Website / Introduction / Text 06
 
