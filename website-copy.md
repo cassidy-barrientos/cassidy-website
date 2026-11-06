@@ -22,7 +22,11 @@ Investigating how power structures shape environmental decisions and their conse
 
 ## Website / About / Heading 01
 
+
 “Policy-thinking is and must be causality-thinking.”
+
+## Website / About / Attribution 01
+
 — Robert A. Dahl, *“Cause and Effect in the Study of Politics”*
 
 ## Website / About / Text 01
@@ -31,11 +35,13 @@ I develop modeling tools to investigate how decisions around energy, resource ma
 
 ## Website / Introduction / Text 02
 
-I’m a PhD researcher in Environmental Engineering at the University of California, Berkeley. My current work focuses on building, validating, and applying reduced-complexity models (RCMs) for evaluating regional air quality. 
+
+I’m a PhD researcher in Environmental Engineering at the University of California, Berkeley, where I build, validate, and apply reduced-complexity models (RCMs) to evaluate regional air quality.
 
 ## Website / Introduction / Text 03
 
-My "character arc" as a researcher has spanned a number of disciplines, including atmospheric science, renewable energy systems, biomass supply chains, and carbon crediting. I am most interested in  questions that are *intersectional in nature*, and that are best explored using interdisciplinary approaches.  
+
+My "character arc" as a researcher spans atmospheric science, renewable energy systems, biomass supply chains, and carbon crediting. I’m most interested in questions that are *intersectional in nature* and best explored through interdisciplinary approaches.
 
 ## Website / Introduction / Heading 01
 
