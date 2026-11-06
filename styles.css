@@ -14,3 +14,12 @@
 .about-copy .about-role{margin-bottom:22px}
 .about-copy p.lead{font-size:20px;line-height:1.65;margin-top:0}
 @media(max-width:760px){.about-quotation h2{font-size:34px}.about-quotation .quote-attribution{font-size:15px}.about-copy p.lead{font-size:19px}}
+
+/* Data-backed near-road model comparison; preserve the full map and legend. */
+.model-comparison{margin:0;min-width:0}
+.model-comparison img{width:100%;height:auto;object-fit:contain}
+.model-comparison>a{display:block}
+.model-comparison figcaption{font:13px/1.6 var(--sans);letter-spacing:0;color:var(--muted);margin-top:12px}
+.model-comparison details{margin-top:10px;font:13px/1.65 var(--sans);color:var(--muted)}
+.model-comparison summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.model-comparison details p{margin-top:10px}

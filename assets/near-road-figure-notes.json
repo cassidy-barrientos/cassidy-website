@@ -1,0 +1,27 @@
+{
+  "scenario": "baseline_2018",
+  "geography_year": 2020,
+  "pollutant": "Primary PM2.5",
+  "units": "\u00b5g m\u207b\u00b3",
+  "aggregation": "Intersection-area weighted census-block means, not point concentrations",
+  "map_center_lon_lat": [
+    -121.901824,
+    37.364176
+  ],
+  "map_extent_km": [
+    6,
+    3
+  ],
+  "shared_color_limits": [
+    0,
+    8.0
+  ],
+  "n_intersecting_blocks": 419,
+  "columns": [
+    "inmap_only_PrimaryPM25",
+    "PrimaryPM25"
+  ],
+  "selection": "Center from notebook hotspot selection: maximum primary PM2.5 enhancement in the San Jose search window, including unpopulated blocks. Illustrative, not representative.",
+  "notebook": "russian nesting blocks.ipynb",
+  "notebook_modified": false
+}
