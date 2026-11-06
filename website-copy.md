@@ -45,7 +45,8 @@ My "character arc" as a researcher spans atmospheric science, renewable energy s
 
 ## Website / Introduction / Heading 01
 
-How I approach research
+
+A values-based approach
 
 ## Website / Approach / Text 01
 
