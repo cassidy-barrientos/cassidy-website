@@ -20,6 +20,11 @@ def render_text(value):
     escaped = html.escape(value, quote=False)
     escaped = re.sub(r'\*\*([^*\n]+)\*\*', r'<strong>\1</strong>', escaped)
     escaped = re.sub(r'\*([^*\n]+)\*', r'<em>\1</em>', escaped)
+    escaped = re.sub(
+        r'\[([^\]\n]+)\]\((https://[^\s)]+)\)',
+        lambda m: '<a href="' + html.escape(html.unescape(m.group(2)), quote=True) + '">' + m.group(1) + '</a>',
+        escaped,
+    )
     return escaped.replace('\n', '<br>')
 
 def build():

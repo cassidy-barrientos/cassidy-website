@@ -9,7 +9,7 @@ You do not need GitHub Desktop, a local Git checkout, or iCloud syncing to chang
 5. Click **Commit changes**, enter a short description such as “Update research introduction,” and commit to **main**.
 6. Open the **Actions** tab. Once “Deploy website to GitHub Pages” shows a green check, refresh your website.
 
-`*words*` adds italic emphasis. `**words**` adds bold. A new line creates a line break. Links, images, and the overall layout are maintained separately in the HTML templates.
+`*words*` adds italic emphasis. `**words**` adds bold. A new line creates a line break. Use `[name](https://example.com)` to add a link. Images and the overall layout are maintained separately in the HTML templates.
 
 For an unpublished revision, choose “Create a new branch” when committing instead. You can ask Cassidy's Codex chat to preview and publish that branch when ready.
 

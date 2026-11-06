@@ -76,7 +76,7 @@ Traffic-related pollution changes sharply over short distances. Regional models 
 
 ## Website / Introduction / Text 07
 
-In partnership with Dr. Yejia Liao, I led the development of a reduced-complexity air quality model to better resolve these near-road patterns in fine particulate matter and black carbon.
+In partnership with [Dr. Yejia Liao](https://scholar.google.com/citations?user=XiAF7LgAAAAJ&hl=en), I led the development of a reduced-complexity air quality model to better resolve these near-road patterns in fine particulate matter and black carbon.
 
 ## Website / Introduction / Heading 03
 
