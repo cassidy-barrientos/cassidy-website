@@ -23,3 +23,14 @@
 .model-comparison details{margin-top:10px;font:13px/1.65 var(--sans);color:var(--muted)}
 .model-comparison summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
 .model-comparison details p{margin-top:10px}
+
+/* Bioenergy photographs replace the second fire image. */
+.biopower-photos{min-width:0}
+.biopower-photos figure+figure{margin-top:22px}
+.biopower-photos img{width:100%;object-fit:cover}
+.biopower-photos .biopower-plant{height:265px;object-position:center 52%}
+.biopower-photos .biopower-residues{height:190px;object-position:center 67%}
+.biopower-photos figcaption{font:12px/1.6 var(--sans);letter-spacing:0;color:var(--muted);padding-top:9px}
+.biopower-comparison{font:15px/1.65 var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:15px;margin-top:22px}
+.project-copy .cbrec-link{margin-left:20px}
+@media(max-width:760px){.biopower-photos .biopower-plant{height:auto;aspect-ratio:3/2}.biopower-photos .biopower-residues{height:auto;aspect-ratio:2/1}.project-copy .cbrec-link{margin-left:18px}}
