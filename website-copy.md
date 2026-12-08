@@ -31,7 +31,7 @@ Developing modeling tools to understand how energy and resource decisions affect
 
 ## Website / About / Text 01
 
-I develop modeling tools to investigate how decisions around energy, resource management, and environmental policy affect communities and neighborhoods. I design these tools to help evaluate policy options and understand who benefits—and who bears the costs.
+Thoughtfully developed models can help us explore how decisions about energy, resource management, and planning affect neighborhoods and communities. I design modeling tools with a critical lens: examining the assumptions they embed, whose experiences they represent, and how they can help assess whether policies reinforce or disrupt structural disparities.
 
 ## Website / Introduction / Text 02
 
