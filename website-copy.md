@@ -41,7 +41,7 @@ I’m a PhD researcher in Environmental Engineering at the University of Califor
 ## Website / Introduction / Text 03
 
 
-My "character arc" as a researcher spans atmospheric science, renewable energy systems, biomass supply chains, and carbon crediting. I’m most interested in questions that are *intersectional in nature* and best explored through interdisciplinary approaches.
+My "character arc" as a researcher spans atmospheric science, renewable energy systems, biomass supply chains, and carbon crediting. I’m most interested in questions that are **intersectional in nature** and best explored through **interdisciplinary approaches**.
 
 ## Website / Introduction / Heading 01
 
