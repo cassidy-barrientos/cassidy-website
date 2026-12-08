@@ -98,7 +98,7 @@ and Energy.
 
 ## Website / Introduction / Text 10
 
-Energy access, wildfire smoke, and climate resilience are deeply connected in rural California. The SAFE collaboration brings engineering, air pollution science, and qualitative social sciences into partnership with Tribal nations.
+Energy access, wildfire smoke, and climate resilience are deeply connected in rural California. Co-led by the Karuk Tribe and Blue Lake Rancheria alongside academic researchers, the SAFE project brings together engineering, air pollution science, and qualitative social sciences to examine these connections.
 
 ## Website / Introduction / Text 11
 
