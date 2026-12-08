@@ -81,7 +81,7 @@ In partnership with [Dr. Yejia Liao](https://scholar.google.com/citations?user=X
 
 ## Website / Introduction / Heading 03
 
-Cal-InMAP: A reduced-complexity model 
+Cal-InMAP: A model 
 built for California.
 
 ## Website / Introduction / Text 08
@@ -94,8 +94,8 @@ By enabling rapid evaluation of emissions scenarios, reduced-complexity models m
 
 ## Website / Introduction / Heading 04
 
-Smoke, Air, Fire, and Energy (SAFE)
-in Rural California.
+Smoke, Air, Fire, and Energy 
+(SAFE) in Rural California.
 
 ## Website / Introduction / Text 10
 
