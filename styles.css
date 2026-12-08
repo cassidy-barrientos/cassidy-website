@@ -65,3 +65,5 @@
 .inmap-resources{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:24px;margin-bottom:24px;letter-spacing:0}
 
 .contact-greeting{display:flex;flex-direction:column;align-items:flex-start;gap:32px}.pixel-computer{width:160px;height:140px;image-rendering:pixelated}.contact-greeting h2{max-width:420px}
+
+.pixel-computer{height:168px}
