@@ -77,7 +77,7 @@ Traffic-related air pollution changes sharply over short distances. Regional mod
 
 ## Website / Introduction / Text 07
 
-In partnership with [Dr. Yejia Liao](https://scholar.google.com/citations?user=XiAF7LgAAAAJ&hl=en), I led the development of an enhanced source-receptor to better resolve these near-road patterns in fine particulate matter.
+In partnership with [Dr. Yejia Liao](https://scholar.google.com/citations?user=XiAF7LgAAAAJ&hl=en), I led the development of an enhanced source–receptor (S–R) framework to better resolve these near-road patterns in fine particulate matter, by integrating pre-generated outputs from InMAP and AERMOD.
 
 ## Website / Introduction / Heading 03
 
