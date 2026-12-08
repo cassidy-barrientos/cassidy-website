@@ -195,9 +195,7 @@ Research experience spanning air quality measurement and modeling, renewable ene
 
 ## Website / Contact / Heading 01
 
-Good research
-starts with
-*a conversation.*
+Let’s talk shop.
 
 ## Website / Contact / Text 01
 
