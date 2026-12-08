@@ -69,33 +69,33 @@ From the roadway to the forest, I study the connections between emissions, energ
 ## Website / Introduction / Heading 02
 
 Resolving sharp air pollution
-gradients near the roadways.
+gradients near roadways.
 
 ## Website / Introduction / Text 06
 
-Traffic-related pollution changes sharply over short distances. Regional models can miss the steep concentration gradients that matter for understanding exposure close to roadways.
+Traffic-related air pollution changes sharply over short distances. Regional models can miss the steep concentration gradients that matter for understanding exposure close to roadways.
 
 ## Website / Introduction / Text 07
 
-In partnership with [Dr. Yejia Liao](https://scholar.google.com/citations?user=XiAF7LgAAAAJ&hl=en), I led the development of a reduced-complexity air quality model to better resolve these near-road patterns in fine particulate matter and black carbon.
+In partnership with [Dr. Yejia Liao](https://scholar.google.com/citations?user=XiAF7LgAAAAJ&hl=en), I led the development of an enhanced source-receptor to better resolve these near-road patterns in fine particulate matter.
 
 ## Website / Introduction / Heading 03
 
-Cal-InMAP:
+Cal-InMAP: A reduced-complexity model 
 built for California.
 
 ## Website / Introduction / Text 08
 
-In collaboration with air quality modelers at Lawrence Berkeley National Laboratory, I lead the development of a California-specific version of the Intervention Model for Air Pollution (InMAP).
+In collaboration with air quality modelers at Lawrence Berkeley National Laboratory, I lead the development of a California-specific implementation of the Intervention Model for Air Pollution (InMAP).
 
 ## Website / Introduction / Text 09
 
-By enabling rapid evaluation of emissions scenarios, reduced-complexity models make it practical to compare more policy options and investigate their air quality implications.
+By enabling rapid evaluation of emissions scenarios, reduced-complexity models make it practical to screen a range of policy options and investigate their air quality, pollution exposure, and association health implications.
 
 ## Website / Introduction / Heading 04
 
-Smoke, Air, Fire,
-and Energy.
+Smoke, Air, Fire, and Energy (SAFE)
+in Rural California.
 
 ## Website / Introduction / Text 10
 
