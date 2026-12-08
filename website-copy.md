@@ -115,7 +115,7 @@ Generating electricity from forest residues has climate and air pollution implic
 
 ## Website / Introduction / Text 13
 
-As part of the C-BREC modeling collaboration, I worked on air pollutant and greenhouse gas emissions from counterfactual biomass decay. The broader study compares biopower with alternative residue fates to inform California’s energy and forest management decisions.
+As part of the C-BREC modeling collaboration, I helped develop approaches to estimate air pollutant and greenhouse gas emissions from biomass decay under counterfactual scenarios. The broader study evaluates biomass-to-electricity supply chains against alternative residue fates to inform California’s energy and forest management policies and decisions.
 
 ## Website / Introduction / Heading 06
 
