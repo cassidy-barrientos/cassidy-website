@@ -43,6 +43,6 @@ document.querySelectorAll('.sf-model-comparison').forEach(figure => {
     const model = button.dataset.model;
     buttons.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.model === model)));
     figure.querySelectorAll('[data-map]').forEach(map => { map.hidden = map.dataset.map !== model; });
-    figure.querySelector('.sf-current-model').textContent = model === 'original' ? 'Original RCM · ISRM-only' : 'Enhanced RCM · AERMOD-enhanced';
+    figure.querySelector('.sf-current-model').textContent = model === 'original' ? 'Original S–R framework · ISRM-only' : 'Enhanced S–R framework · AERMOD-enhanced';
   }));
 });
