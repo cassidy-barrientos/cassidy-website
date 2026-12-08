@@ -14,7 +14,7 @@ Barrientos
 ## Website / Top / Text 01
 
 PhD Graduate Student Researcher
-Environmental Engineering · University of California, Berkeley
+Environmental Engineering · University of California, Berkeley // [Apte Research Group](https://apte.berkeley.edu/)
 
 ## Website / Introduction / Text 01
 
@@ -36,7 +36,7 @@ Thoughtfully developed models can help us explore how decisions about energy, re
 ## Website / Introduction / Text 02
 
 
-I’m a PhD researcher in Environmental Engineering at the University of California, Berkeley, and a member of [Professor Joshua Apte’s lab](https://apte.berkeley.edu/). I build, validate, and apply models to evaluate air quality and health outcomes.
+I’m a PhD researcher in Environmental Engineering at the University of California, Berkeley, and a member of [Apte Research Group](https://apte.berkeley.edu/), led by Professor Joshua Apte. I build, validate, and apply models to evaluate air quality and health outcomes.
 
 ## Website / Introduction / Text 03
 
