@@ -61,3 +61,5 @@
 .neighborhood-code{font:12px var(--mono);font-weight:500;color:var(--teal)}
 
 .inmap-brand{background:#fff;padding:48px 36px 24px;display:flex;flex-direction:column;justify-content:center;min-height:360px;border:1px solid var(--line)}.inmap-logo-link{display:block;width:100%;max-width:400px;margin:0 auto 36px}.inmap-brand img{width:100%;height:230px;object-fit:contain}.inmap-brand figcaption{border-top:1px solid var(--line);padding-top:16px;color:var(--muted);letter-spacing:0;display:flex;flex-direction:column;gap:5px;font-size:12px}.inmap-brand figcaption span:first-child{color:var(--teal);font-size:15px}@media(max-width:760px){.inmap-brand{padding:30px 26px 22px;min-height:310px}.inmap-brand img{height:200px}}
+
+.inmap-resources{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:24px;margin-bottom:24px;letter-spacing:0}
