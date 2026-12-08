@@ -14,7 +14,8 @@ Barrientos
 ## Website / Top / Text 01
 
 PhD Graduate Student Researcher
-Environmental Engineering · University of California, Berkeley // [Apte Research Group](https://apte.berkeley.edu/)
+Environmental Engineering · University of California, Berkeley
+[Apte Research Group](https://apte.berkeley.edu/)
 
 ## Website / Introduction / Text 01
 
