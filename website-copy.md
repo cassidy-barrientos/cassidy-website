@@ -18,7 +18,7 @@ Environmental Engineering · University of California, Berkeley
 
 ## Website / Introduction / Text 01
 
-Investigating how power structures shape environmental decisions and their consequences.
+Developing modeling tools to understand how energy and resource decisions affect communities.
 
 ## Website / About / Heading 01
 
