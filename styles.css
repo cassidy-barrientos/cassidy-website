@@ -67,3 +67,5 @@
 .contact-greeting{display:flex;flex-direction:column;align-items:flex-start;gap:32px}.pixel-computer{width:160px;height:140px;image-rendering:pixelated}.contact-greeting h2{max-width:420px}
 
 .pixel-computer{height:168px}
+
+.contact{background:#141e38;color:#f6f4ee}.contact .section-label{border-color:#39435d;color:#b7c3dd}.contact .section-label span:first-child,.contact .eyebrow{color:#b7c3dd}.contact .copy-email,.contact .social-links,.contact .contact-location,.contact footer{color:#ccd4e7}.contact footer{border-color:#39435d}.contact a:hover{color:#f6d56d}.pixel-night{width:240px;height:160px;image-rendering:pixelated}
