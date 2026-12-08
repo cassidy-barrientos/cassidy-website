@@ -1,6 +1,8 @@
 {
   "scenario": "baseline_2018",
-  "geography": "2020 census block groups",
+  "geography": "2020 decennial census blocks",
+  "emissions_source": "2018 on-road mobile emissions generated using BEAM-CORE",
+  "emissions_source_url": "https://transportation.lbl.gov/beam",
   "pollutant": "On-road primary PM2.5",
   "units": "\u00b5g/m\u00b3",
   "color_limits": [
@@ -27,111 +29,111 @@
     "eligible_group_count": 676,
     "hotspot_population": 85218.0
   },
-  "method": "Neighborhoods overlap selected high-concentration block groups by at least 0.01 km\u00b2. Neighborhood means use full neighborhood polygons and paired finite estimates for populated block groups, assigning population to neighborhood intersections in proportion to block-group area. Map color upper limit is regional enhanced census-block 99th percentile; higher values are saturated.",
+  "method": "Neighborhoods overlap selected high-concentration block groups by at least 0.01 km\u00b2. Maps show census-block checkpoint estimates. Neighborhood means use full neighborhood polygons and paired finite estimates for populated census blocks, assigning population to neighborhood intersections in proportion to block area. Map extent is retained from the notebook block-group hotspot selection. Map color upper limit is regional enhanced census-block 99th percentile; higher values are saturated.",
   "neighborhoods": [
     {
       "letter": "A",
       "neighborhood": "South of Market",
-      "original": 1.2023746176411085,
-      "enhanced": 1.8219332645771427,
-      "delta": 0.6195586469360341,
-      "percent": 51.52792131885833
+      "original": 1.2037843887363358,
+      "enhanced": 1.8123713519491171,
+      "delta": 0.6085869632127814,
+      "percent": 50.55614351766443
     },
     {
       "letter": "B",
       "neighborhood": "Mission",
-      "original": 1.0916444254996083,
-      "enhanced": 1.5311218268050417,
-      "delta": 0.43947740130543345,
-      "percent": 40.25829208116917
+      "original": 1.0911041535770891,
+      "enhanced": 1.5132273241549818,
+      "delta": 0.4221231705778927,
+      "percent": 38.6877063196945
     },
     {
       "letter": "C",
       "neighborhood": "Financial District/South Beach",
-      "original": 1.1307924504190214,
-      "enhanced": 3.5321149055852725,
-      "delta": 2.401322455166251,
-      "percent": 212.35748914634402
+      "original": 1.1245124732421587,
+      "enhanced": 3.328561311994448,
+      "delta": 2.204048838752289,
+      "percent": 196.00039049790576
     },
     {
       "letter": "D",
       "neighborhood": "Potrero Hill",
-      "original": 1.127890427290432,
-      "enhanced": 1.7721255520982533,
-      "delta": 0.6442351248078213,
-      "percent": 57.11859141809444
+      "original": 1.1392254693508308,
+      "enhanced": 1.7738735298946906,
+      "delta": 0.6346480605438598,
+      "percent": 55.70873173205158
     },
     {
       "letter": "E",
       "neighborhood": "Mission Bay",
-      "original": 1.2377292334885523,
-      "enhanced": 1.6642287119025823,
-      "delta": 0.4264994784140299,
-      "percent": 34.45822130353476
+      "original": 1.2403940628204142,
+      "enhanced": 1.6273303063163453,
+      "delta": 0.38693624349593114,
+      "percent": 31.194622345749835
     },
     {
       "letter": "F",
       "neighborhood": "Portola",
-      "original": 0.8906570098478875,
-      "enhanced": 1.4790480553612428,
-      "delta": 0.5883910455133553,
-      "percent": 66.0625851486696
+      "original": 0.8830011660208513,
+      "enhanced": 1.3485846970456457,
+      "delta": 0.46558353102479433,
+      "percent": 52.72739707954133
     },
     {
       "letter": "G",
       "neighborhood": "Hayes Valley",
-      "original": 1.0311470071948239,
-      "enhanced": 1.8292723576409413,
-      "delta": 0.7981253504461174,
-      "percent": 77.4017036249149
+      "original": 1.031813923624401,
+      "enhanced": 1.8577096539807785,
+      "delta": 0.8258957303563774,
+      "percent": 80.04308833663485
     },
     {
       "letter": "H",
       "neighborhood": "Pacific Heights",
-      "original": 0.8404269195128694,
-      "enhanced": 1.5250272706075703,
-      "delta": 0.6846003510947009,
-      "percent": 81.45864145945144
+      "original": 0.8376379223226643,
+      "enhanced": 1.5314538234279182,
+      "delta": 0.6938159011052539,
+      "percent": 82.83004895258203
     },
     {
       "letter": "I",
       "neighborhood": "Bernal Heights",
-      "original": 0.997751502657007,
-      "enhanced": 1.3602205369888378,
-      "delta": 0.36246903433183086,
-      "percent": 36.328588167151615
+      "original": 0.997522963771215,
+      "enhanced": 1.3372314372086302,
+      "delta": 0.3397084734374153,
+      "percent": 34.05520331613423
     },
     {
       "letter": "J",
       "neighborhood": "Bayview Hunters Point",
-      "original": 0.9294849807352461,
-      "enhanced": 1.1177261897866544,
-      "delta": 0.1882412090514083,
-      "percent": 20.25220557114379
+      "original": 0.9303002997831478,
+      "enhanced": 1.1160282888163395,
+      "delta": 0.18572798903319176,
+      "percent": 19.964304975123063
     },
     {
       "letter": "K",
       "neighborhood": "Castro/Upper Market",
-      "original": 0.9638089584606577,
-      "enhanced": 1.4780352492143056,
-      "delta": 0.5142262907536479,
-      "percent": 53.35354960540538
+      "original": 0.9635021126239802,
+      "enhanced": 1.4914131549915566,
+      "delta": 0.5279110423675764,
+      "percent": 54.79085468010808
     },
     {
       "letter": "L",
       "neighborhood": "Haight Ashbury",
-      "original": 0.8641176273240312,
-      "enhanced": 1.3160385560310772,
-      "delta": 0.45192092870704603,
-      "percent": 52.29854297805945
+      "original": 0.8616385098667292,
+      "enhanced": 1.3267163024558037,
+      "delta": 0.46507779258907456,
+      "percent": 53.97597568625488
     },
     {
       "letter": "M",
       "neighborhood": "Tenderloin",
-      "original": 1.1199784099374486,
-      "enhanced": 1.3441465017564596,
-      "delta": 0.22416809181901098,
-      "percent": 20.015394031705565
+      "original": 1.1225227212541797,
+      "enhanced": 1.3290484740712014,
+      "delta": 0.20652575281702168,
+      "percent": 18.398358350045086
     }
   ]
 }
