@@ -34,3 +34,28 @@
 .biopower-comparison{font:15px/1.65 var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:15px;margin-top:22px}
 .project-copy .cbrec-link{margin-left:20px}
 @media(max-width:760px){.biopower-photos .biopower-plant{height:auto;aspect-ratio:3/2}.biopower-photos .biopower-residues{height:auto;aspect-ratio:2/1}.project-copy .cbrec-link{margin-left:18px}}
+
+/* Model estimates remain legible as a single-map comparison at narrow widths. */
+.sf-model-comparison .sf-map-title{font:500 14px/1.5 var(--mono);letter-spacing:.03em;text-transform:uppercase;color:#882255;margin:0 0 14px}
+.sf-model-switch{display:flex;gap:8px;margin-bottom:12px}
+.sf-model-switch button{flex:1;min-height:44px;padding:10px 12px;background:transparent;border:1px solid #8caaa0;color:var(--teal);font:13px/1.4 var(--mono)}
+.sf-model-switch button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:white}
+.sf-map-stage{background:#e3eef0}
+.sf-map-stage img{width:100%;height:auto;aspect-ratio:3.90/3.02}
+.sf-map-stage img[hidden]{display:none}
+.sf-model-comparison .sf-current-model{font:13px/1.5 var(--sans);color:var(--muted);margin:9px 0 16px}
+.sf-color-legend{padding:0 7px 0 0;margin-bottom:16px}
+.sf-color-ramp{height:14px;position:relative}
+.sf-color-ramp:after{content:'';position:absolute;right:-7px;top:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:7px solid #4d0000}
+.sf-color-ticks{display:flex;justify-content:space-between;font:12px/1.5 var(--sans);color:var(--muted);margin-top:5px}
+.sf-color-legend p{font:13px/1.6 var(--sans);text-align:center;margin-top:5px}
+.sf-model-comparison details{font-size:14px}
+.sf-model-comparison details+details{margin-top:14px}
+.sf-table-scroll{overflow-x:auto;margin-top:14px}
+.sf-model-comparison table{width:100%;border-collapse:collapse;font:13px/1.6 var(--sans)}
+.sf-model-comparison th,.sf-model-comparison td{border-bottom:1px solid var(--line);padding:9px 5px;vertical-align:top}
+.sf-model-comparison th{text-align:left;font-weight:400}
+.sf-model-comparison thead th{font-weight:500}
+.sf-model-comparison td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sf-model-comparison tbody tr:nth-child(odd){background:#e9eee680}
+.neighborhood-code{font:12px var(--mono);font-weight:500;color:var(--teal)}

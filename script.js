@@ -35,3 +35,14 @@ if ('IntersectionObserver' in window && navigation) {
   }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
   document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
 }
+
+// Keep the same map extent and color scale while switching the model estimate.
+document.querySelectorAll('.sf-model-comparison').forEach(figure => {
+  const buttons = figure.querySelectorAll('[data-model]');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const model = button.dataset.model;
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.model === model)));
+    figure.querySelectorAll('[data-map]').forEach(map => { map.hidden = map.dataset.map !== model; });
+    figure.querySelector('.sf-current-model').textContent = model === 'original' ? 'Original RCM · ISRM-only' : 'Enhanced RCM · AERMOD-enhanced';
+  }));
+});
