@@ -1,13 +1,16 @@
 {
   "scenario": "baseline_2018",
-  "geography": "2020 decennial census blocks",
+  "geography": "2020 census block groups",
+  "population_year": 2018,
+  "geography_year": 2020,
+  "checkpoint": "/Users/cass/Documents/Research_Projects/LBL_BREATHE/_es&t/analyses/census_block_groups_2018_demo_2020_geo/checkpoints/baseline_2018/block_group/geography_2020_population_2018/20261001T062044_956445Z/area_weighted_concentrations.gpkg",
   "emissions_source": "2018 on-road mobile emissions generated using BEAM-CORE",
   "emissions_source_url": "https://transportation.lbl.gov/beam",
   "pollutant": "On-road primary PM2.5",
   "units": "\u00b5g/m\u00b3",
   "color_limits": [
     0.0,
-    3.4874633371089043
+    3.032394010993089
   ],
   "colors": [
     "#ffffff",
@@ -24,116 +27,132 @@
   ],
   "selection": {
     "quantile": 0.9,
-    "threshold_ug_m3": 1.7388937677237317,
+    "threshold_ug_m3": 1.563273539078081,
     "hotspot_group_count": 68,
     "eligible_group_count": 676,
-    "hotspot_population": 85218.0
+    "hotspot_population": 75527.0
   },
-  "method": "Neighborhoods overlap selected high-concentration block groups by at least 0.01 km\u00b2. Maps show census-block checkpoint estimates. Neighborhood means use full neighborhood polygons and paired finite estimates for populated census blocks, assigning population to neighborhood intersections in proportion to block area. Map extent is retained from the notebook block-group hotspot selection. Map color upper limit is regional enhanced census-block 99th percentile; higher values are saturated.",
+  "method": "Neighborhoods overlap selected high-concentration block groups by at least 0.01 km\u00b2. Maps show block-group checkpoint estimates using 2020 geometry and 2018 population. Neighborhood means use full neighborhood polygons and paired finite estimates for populated block groups, assigning population to neighborhood intersections in proportion to block-group area. Map extent is selected from the top decile of enhanced estimates in populated SF block groups. Map color upper limit is regional enhanced block-group 99th percentile; higher values are saturated.",
   "neighborhoods": [
     {
       "letter": "A",
       "neighborhood": "South of Market",
-      "original": 1.2037843887363358,
-      "enhanced": 1.8123713519491171,
-      "delta": 0.6085869632127814,
-      "percent": 50.55614351766443
+      "original": 1.2067111399813462,
+      "enhanced": 1.6226382903343655,
+      "delta": 0.4159271503530193,
+      "percent": 34.46783049996944
     },
     {
       "letter": "B",
       "neighborhood": "Mission",
-      "original": 1.0911041535770891,
-      "enhanced": 1.5132273241549818,
-      "delta": 0.4221231705778927,
-      "percent": 38.6877063196945
+      "original": 1.0903493764428192,
+      "enhanced": 1.3491202338715242,
+      "delta": 0.2587708574287051,
+      "percent": 23.73283857628507
     },
     {
       "letter": "C",
       "neighborhood": "Financial District/South Beach",
-      "original": 1.1245124732421587,
-      "enhanced": 3.328561311994448,
-      "delta": 2.204048838752289,
-      "percent": 196.00039049790576
+      "original": 1.1166899731620799,
+      "enhanced": 3.130234012658532,
+      "delta": 2.0135440394964523,
+      "percent": 180.31361325783126
     },
     {
       "letter": "D",
-      "neighborhood": "Potrero Hill",
-      "original": 1.1392254693508308,
-      "enhanced": 1.7738735298946906,
-      "delta": 0.6346480605438598,
-      "percent": 55.70873173205158
+      "neighborhood": "Portola",
+      "original": 0.8808304137316344,
+      "enhanced": 1.2856001546716702,
+      "delta": 0.4047697409400358,
+      "percent": 45.95319764507568
     },
     {
       "letter": "E",
-      "neighborhood": "Mission Bay",
-      "original": 1.2403940628204142,
-      "enhanced": 1.6273303063163453,
-      "delta": 0.38693624349593114,
-      "percent": 31.194622345749835
+      "neighborhood": "Potrero Hill",
+      "original": 1.134817657382916,
+      "enhanced": 1.575502871268622,
+      "delta": 0.44068521388570603,
+      "percent": 38.83312980007745
     },
     {
       "letter": "F",
-      "neighborhood": "Portola",
-      "original": 0.8830011660208513,
-      "enhanced": 1.3485846970456457,
-      "delta": 0.46558353102479433,
-      "percent": 52.72739707954133
+      "neighborhood": "Hayes Valley",
+      "original": 1.0318390269932889,
+      "enhanced": 1.6639021844560382,
+      "delta": 0.6320631574627493,
+      "percent": 61.25598479295165
     },
     {
       "letter": "G",
-      "neighborhood": "Hayes Valley",
-      "original": 1.031813923624401,
-      "enhanced": 1.8577096539807785,
-      "delta": 0.8258957303563774,
-      "percent": 80.04308833663485
+      "neighborhood": "Pacific Heights",
+      "original": 0.8342884910038063,
+      "enhanced": 1.3955864117040604,
+      "delta": 0.5612979207002541,
+      "percent": 67.2786364372481
     },
     {
       "letter": "H",
-      "neighborhood": "Pacific Heights",
-      "original": 0.8376379223226643,
-      "enhanced": 1.5314538234279182,
-      "delta": 0.6938159011052539,
-      "percent": 82.83004895258203
+      "neighborhood": "Mission Bay",
+      "original": 1.2402092043551378,
+      "enhanced": 1.4014719947892702,
+      "delta": 0.16126279043413239,
+      "percent": 13.002869989017938
     },
     {
       "letter": "I",
       "neighborhood": "Bernal Heights",
-      "original": 0.997522963771215,
-      "enhanced": 1.3372314372086302,
-      "delta": 0.3397084734374153,
-      "percent": 34.05520331613423
+      "original": 0.9975291295676758,
+      "enhanced": 1.2236968099688597,
+      "delta": 0.22616768040118385,
+      "percent": 22.672789565474023
     },
     {
       "letter": "J",
-      "neighborhood": "Bayview Hunters Point",
-      "original": 0.9303002997831478,
-      "enhanced": 1.1160282888163395,
-      "delta": 0.18572798903319176,
-      "percent": 19.964304975123063
+      "neighborhood": "Marina",
+      "original": 0.6145535720206025,
+      "enhanced": 1.005001693439563,
+      "delta": 0.39044812141896046,
+      "percent": 63.53361841754472
     },
     {
       "letter": "K",
-      "neighborhood": "Castro/Upper Market",
-      "original": 0.9635021126239802,
-      "enhanced": 1.4914131549915566,
-      "delta": 0.5279110423675764,
-      "percent": 54.79085468010808
+      "neighborhood": "Bayview Hunters Point",
+      "original": 0.9222154695746174,
+      "enhanced": 0.9540185834205259,
+      "delta": 0.031803113845908504,
+      "percent": 3.4485556678612275
     },
     {
       "letter": "L",
-      "neighborhood": "Haight Ashbury",
-      "original": 0.8616385098667292,
-      "enhanced": 1.3267163024558037,
-      "delta": 0.46507779258907456,
-      "percent": 53.97597568625488
+      "neighborhood": "Castro/Upper Market",
+      "original": 0.9606664118324973,
+      "enhanced": 1.2797963263105192,
+      "delta": 0.31912991447802186,
+      "percent": 33.219639049238005
     },
     {
       "letter": "M",
+      "neighborhood": "Outer Mission",
+      "original": 0.56243916482638,
+      "enhanced": 0.9697551869127172,
+      "delta": 0.4073160220863372,
+      "percent": 72.41956953905799
+    },
+    {
+      "letter": "N",
+      "neighborhood": "Haight Ashbury",
+      "original": 0.8689352594555413,
+      "enhanced": 1.1586126468446685,
+      "delta": 0.2896773873891272,
+      "percent": 33.337050630289035
+    },
+    {
+      "letter": "O",
       "neighborhood": "Tenderloin",
-      "original": 1.1225227212541797,
-      "enhanced": 1.3290484740712014,
-      "delta": 0.20652575281702168,
-      "percent": 18.398358350045086
+      "original": 1.1178169783355967,
+      "enhanced": 1.169350888206485,
+      "delta": 0.05153390987088824,
+      "percent": 4.610227870006145
     }
   ]
 }
